@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón del Antojo - Gastronomía Salvadoreña</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#hero" class="logo">El Rincón del Antojo</a>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Nuestro Menú</a></li>
+                <li><a href="#contacto">Reservaciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>El Auténtico Sabor Cuscatleco</h1>
+            <p>Disfruta de las mejores pupusas hechas a mano y platillos típicos con ingredientes 100% frescos y
+                locales.</p>
+            <a href="#contacto" class="btn-cta">Reserva tu Mesa</a>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section-padding">
+        <div class="container">
+            <h2>Nuestra Historia</h2>
+            <p>Fundado en el corazón de El Salvador, El Rincón del Antojo nació con la misión de preservar las recetas
+                tradicionales de nuestros abuelos. Cada platillo es un homenaje a nuestra cultura, preparado con amor,
+                maíz seleccionado y el toque único del curtido y la salsa artesanal que nos caracteriza desde hace más
+                de 20 años.</p>
+        </div>
+    </section>
+
+    <section id="servicios" class="section-padding bg-light">
+        <div class="container">
+            <h2>Especialidades de la Casa</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <h3>Pupusas de Tres Quesos y Loroco</h3>
+                    <p>Nuestra especialidad premium: masa de arroz o maíz perfectamente tostada, rellena de una mezcla
+                        de quesos locales y flor de loroco fresca.</p>
+                    <span class="price">$1.50 c/u</span>
+                </div>
+                <div class="card">
+                    <h3>Tamales de Elote con Crema</h3>
+                    <p>Tamales de maíz tierno molido artesanalmente, servidos calientes acompañados de crema puramente
+                        santaneca y queso duro viejo.</p>
+                    <span class="price">$2.00 c/u</span>
+                </div>
+                <div class="card">
+                    <h3>Sopa de Gallina India</h3>
+                    <p>Preparada a fuego de leña con verduras de la estación, hierbas aromáticas y servida con una
+                        porción de gallina asada al carbón.</p>
+                    <span class="price">$6.50</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section-padding">
+        <div class="container form-container">
+            <h2>Reserva tu Mesa Especial</h2>
+            <p>Déjanos tus datos para asegurar tu lugar en nuestra experiencia gastronómica.</p>
+
+            <form id="reservationForm" novalidate>
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+                    <span class="error-message" id="error-nombre"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+                    <span class="error-message" id="error-correo"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="personas">Número de Personas:</label>
+                    <input type="number" id="personas" name="personas" min="1" max="20"
+                        placeholder="Cantidad de asistentes">
+                    <span class="error-message" id="error-personas"></span>
+                </div>
+
+                <button type="submit" class="btn-submit">Confirmar Reserva</button>
+            </form>
+            <div id="successMessage" class="success-box hidden">
+                🎉 ¡Tu reservación ha sido procesada con éxito! Te esperamos para disfrutar del mejor sabor.
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 El Rincón del Antojo. Todos los derechos reservados.</p>
+            <p>Diseñado con orgullo salvadoreño por Yancy Cruz.</p>
+            <div class="socials">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
